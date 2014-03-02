@@ -14,7 +14,7 @@
 #ifndef TIG_PAGER_H
 #define TIG_PAGER_H
 
-#include "view.h"
+#include "tig/view.h"
 
 bool pager_draw(struct view *view, struct line *line, unsigned int lineno);
 bool pager_read(struct view *view, char *data);

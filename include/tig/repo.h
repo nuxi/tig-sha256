@@ -11,10 +11,10 @@
  * GNU General Public License for more details.
  */
 
-#ifndef REPO_H
-#define REPO_H
+#ifndef TIG_REPO_H
+#define TIG_REPO_H
 
-#include "tig.h"
+#include "tig/tig.h"
 
 struct repo_info {
 	char head[SIZEOF_REF];

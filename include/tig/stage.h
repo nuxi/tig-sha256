@@ -11,12 +11,12 @@
  * GNU General Public License for more details.
  */
 
-#ifndef TIG_STASH_H
-#define TIG_STASH_H
+#ifndef TIG_STAGE_H
+#define TIG_STAGE_H
 
-#include "view.h"
+#include "tig/view.h"
 
-extern struct view_ops stash_ops;
+extern struct view_ops stage_ops;
 
 #endif
 /* vim: set ts=8 sw=8 noexpandtab: */

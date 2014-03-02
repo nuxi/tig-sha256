@@ -11,12 +11,13 @@
  * GNU General Public License for more details.
  */
 
-#ifndef TIG_LOG_H
-#define TIG_LOG_H
+#ifndef TIG_GREP_H
+#define TIG_GREP_H
 
-#include "view.h"
+#include "tig/view.h"
 
-extern struct view_ops log_ops;
+void open_grep_view(struct view *prev);
+extern struct view_ops grep_ops;
 
 #endif
 /* vim: set ts=8 sw=8 noexpandtab: */
